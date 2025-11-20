@@ -1,0 +1,22 @@
+{
+  "compilerOptions": {
+    // Use CommonJS modules (good for simple Node + Express)
+    "module": "commonjs",
+    "target": "es2019",
+
+    // Where our TS lives and where compiled JS should go
+    "rootDir": "./src",
+    "outDir": "./dist",
+
+    // Load Node.js type definitions
+    "types": ["node"],
+
+    // Helpful but not strict about ESM
+    "esModuleInterop": true,
+    "verbatimModuleSyntax": false,
+
+    // Good defaults
+    "strict": true,
+    "skipLibCheck": true
+  }
+}
